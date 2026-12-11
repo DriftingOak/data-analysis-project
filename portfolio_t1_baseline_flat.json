@@ -1,6 +1,6 @@
 {
   "bankroll_initial": 1000,
-  "bankroll_current": 1071.6600866097967,
+  "bankroll_current": 1049.5856185246903,
   "entry_cost_rate": 0.005,
   "positions": [
     {
@@ -54,8 +54,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.945,
-      "price_yes_current": 0.055
+      "current_price": 0.9635,
+      "price_yes_current": 0.0365
     },
     {
       "market_id": "1171825",
@@ -72,8 +72,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9705,
-      "price_yes_current": 0.0295
+      "current_price": 0.9875,
+      "price_yes_current": 0.0125
     },
     {
       "market_id": "569343",
@@ -108,8 +108,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9625,
-      "price_yes_current": 0.0375
+      "current_price": 0.9785,
+      "price_yes_current": 0.0215
     },
     {
       "market_id": "1117207",
@@ -162,8 +162,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9855,
-      "price_yes_current": 0.0145
+      "current_price": 0.9815,
+      "price_yes_current": 0.0185
     },
     {
       "market_id": "1301486",
@@ -248,12 +248,12 @@
       "shares": 52.92553191489362,
       "cluster": "mideast",
       "expected_close": "2026-12-31",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.9805,
-      "price_yes_current": 0.0195
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2026-12-11 08:44",
+      "pnl": 27.925531914893618,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
     },
     {
       "market_id": "1277913",
@@ -378,8 +378,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9835,
-      "price_yes_current": 0.0165
+      "current_price": 0.988,
+      "price_yes_current": 0.012
     },
     {
       "market_id": "1345278",
@@ -990,8 +990,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.98,
-      "price_yes_current": 0.02
+      "current_price": 0.9795,
+      "price_yes_current": 0.0205
     },
     {
       "market_id": "1090489",
@@ -1260,8 +1260,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.977,
-      "price_yes_current": 0.023
+      "current_price": 0.9785,
+      "price_yes_current": 0.0215
     },
     {
       "market_id": "1746821",
@@ -1350,8 +1350,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.05249999999999999,
-      "price_yes_current": 0.9475
+      "current_price": 0.03749999999999998,
+      "price_yes_current": 0.9625
     },
     {
       "market_id": "2097480",
@@ -1386,8 +1386,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9645,
-      "price_yes_current": 0.0355
+      "current_price": 0.9235,
+      "price_yes_current": 0.0765
     },
     {
       "market_id": "2037919",
@@ -1458,8 +1458,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9785,
-      "price_yes_current": 0.0215
+      "current_price": 0.968,
+      "price_yes_current": 0.032
     },
     {
       "market_id": "567688",
@@ -1472,12 +1472,12 @@
       "shares": 65.46052631578948,
       "cluster": "mideast",
       "expected_close": "2026-12-31",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.02300000000000002,
-      "price_yes_current": 0.977
+      "status": "closed",
+      "resolution": "lose",
+      "close_date": "2026-12-11 08:44",
+      "pnl": -25,
+      "current_price": 0.0,
+      "price_yes_current": 1.0
     },
     {
       "market_id": "1439093",
@@ -1494,8 +1494,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9325,
-      "price_yes_current": 0.0675
+      "current_price": 0.9275,
+      "price_yes_current": 0.0725
     },
     {
       "market_id": "678747",
@@ -1512,8 +1512,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.035499999999999976,
-      "price_yes_current": 0.9645
+      "current_price": 0.02400000000000002,
+      "price_yes_current": 0.976
     },
     {
       "market_id": "678748",
@@ -1530,8 +1530,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.974,
-      "price_yes_current": 0.026
+      "current_price": 0.9835,
+      "price_yes_current": 0.0165
     },
     {
       "market_id": "994858",
@@ -1580,12 +1580,12 @@
       "shares": 41.49291075896581,
       "cluster": "mideast",
       "expected_close": "2026-12-31",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.04149999999999998,
-      "price_yes_current": 0.9585
+      "status": "closed",
+      "resolution": "lose",
+      "close_date": "2026-12-11 08:44",
+      "pnl": -25,
+      "current_price": 0.0,
+      "price_yes_current": 1.0
     },
     {
       "market_id": "678777",
@@ -1602,8 +1602,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.15800000000000003,
-      "price_yes_current": 0.842
+      "current_price": 0.15749999999999997,
+      "price_yes_current": 0.8425
     },
     {
       "market_id": "677408",
@@ -2848,12 +2848,66 @@
       "pnl": -25,
       "current_price": 0.0,
       "price_yes_current": 1.0
+    },
+    {
+      "market_id": "682705",
+      "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+      "token_id": "54533569528927082430133047556849600511985191158927477533124630301934489498530",
+      "bet_side": "NO",
+      "entry_date": "2026-02-08 22:16",
+      "entry_price": 0.47,
+      "size_usd": 25,
+      "shares": 52.92553191489362,
+      "cluster": "mideast",
+      "expected_close": "2026-12-31",
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2026-12-11 08:44",
+      "pnl": 27.925531914893618,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
+    },
+    {
+      "market_id": "567688",
+      "question": "Netanyahu out by end of 2026?",
+      "token_id": "66255671088804707681511323064315150986307471908131081808279119719218775249892",
+      "bet_side": "NO",
+      "entry_date": "2026-06-01 11:10",
+      "entry_price": 0.38,
+      "size_usd": 25,
+      "shares": 65.46052631578948,
+      "cluster": "mideast",
+      "expected_close": "2026-12-31",
+      "status": "closed",
+      "resolution": "lose",
+      "close_date": "2026-12-11 08:44",
+      "pnl": -25,
+      "current_price": 0.0,
+      "price_yes_current": 1.0
+    },
+    {
+      "market_id": "682708",
+      "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+      "token_id": "1507744758511144558263623459899956467548763419522526462308518027912401299177",
+      "bet_side": "NO",
+      "entry_date": "2026-06-25 02:27",
+      "entry_price": 0.5994999999999999,
+      "size_usd": 25,
+      "shares": 41.49291075896581,
+      "cluster": "mideast",
+      "expected_close": "2026-12-31",
+      "status": "closed",
+      "resolution": "lose",
+      "close_date": "2026-12-11 08:44",
+      "pnl": -25,
+      "current_price": 0.0,
+      "price_yes_current": 1.0
     }
   ],
   "created_at": "2026-02-08T22:16:55.328959",
-  "last_updated": "2026-12-10T12:04:37.937402",
+  "last_updated": "2026-12-11T08:44:43.826390",
   "total_trades": 90,
-  "wins": 28,
-  "losses": 40,
-  "total_pnl": 71.66008660979668
+  "wins": 29,
+  "losses": 42,
+  "total_pnl": 49.58561852469029
 }
