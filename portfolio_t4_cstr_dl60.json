@@ -630,8 +630,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.16400000000000003,
-      "price_yes_current": 0.836
+      "current_price": 0.16100000000000003,
+      "price_yes_current": 0.839
     },
     {
       "market_id": "678747",
@@ -648,8 +648,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.03500000000000003,
-      "price_yes_current": 0.965
+      "current_price": 0.035499999999999976,
+      "price_yes_current": 0.9645
     }
   ],
   "closed_trades": [
@@ -1213,7 +1213,7 @@
     }
   ],
   "created_at": "2026-02-08T22:16:55.329114",
-  "last_updated": "2026-12-19T03:08:00.870480",
+  "last_updated": "2026-12-19T11:15:15.451717",
   "total_trades": 36,
   "wins": 15,
   "losses": 16,
