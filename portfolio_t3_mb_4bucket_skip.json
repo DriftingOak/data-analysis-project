@@ -630,8 +630,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.8585,
-      "price_yes_current": 0.1415
+      "current_price": 0.8605,
+      "price_yes_current": 0.1395
     },
     {
       "market_id": "540843",
@@ -1314,8 +1314,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9925,
-      "price_yes_current": 0.0075
+      "current_price": 0.9915,
+      "price_yes_current": 0.0085
     },
     {
       "market_id": "1277642",
@@ -2430,8 +2430,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.8905,
-      "price_yes_current": 0.1095
+      "current_price": 0.889,
+      "price_yes_current": 0.111
     },
     {
       "market_id": "689399",
@@ -2880,8 +2880,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9695,
-      "price_yes_current": 0.0305
+      "current_price": 0.972,
+      "price_yes_current": 0.028
     },
     {
       "market_id": "1487673",
@@ -2916,8 +2916,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.8694999999999999,
-      "price_yes_current": 0.1305
+      "current_price": 0.872,
+      "price_yes_current": 0.128
     },
     {
       "market_id": "1487680",
@@ -5058,8 +5058,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.14949999999999997,
-      "price_yes_current": 0.8505
+      "current_price": 0.14049999999999996,
+      "price_yes_current": 0.8595
     },
     {
       "market_id": "1969907",
@@ -5724,8 +5724,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.96,
-      "price_yes_current": 0.04
+      "current_price": 0.95,
+      "price_yes_current": 0.05
     },
     {
       "market_id": "2039645",
@@ -6498,8 +6498,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.18400000000000005,
-      "price_yes_current": 0.816
+      "current_price": 0.18600000000000005,
+      "price_yes_current": 0.814
     }
   ],
   "closed_trades": [
@@ -12409,7 +12409,7 @@
     }
   ],
   "created_at": "2026-02-08T22:16:55.329081",
-  "last_updated": "2026-12-20T11:24:22.968143",
+  "last_updated": "2026-12-20T16:32:17.786999",
   "total_trades": 361,
   "wins": 198,
   "losses": 130,
