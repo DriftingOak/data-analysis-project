@@ -1,6 +1,6 @@
 {
   "bankroll_initial": 1000,
-  "bankroll_current": 1434.1780648021604,
+  "bankroll_current": 1438.9329667629447,
   "entry_cost_rate": 0.005,
   "positions": [
     {
@@ -504,8 +504,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9319999999999999,
-      "price_yes_current": 0.068
+      "current_price": 0.943,
+      "price_yes_current": 0.057
     },
     {
       "market_id": "1277634",
@@ -720,8 +720,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.892,
-      "price_yes_current": 0.108
+      "current_price": 0.8925,
+      "price_yes_current": 0.1075
     },
     {
       "market_id": "540843",
@@ -1692,8 +1692,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9875,
-      "price_yes_current": 0.0125
+      "current_price": 0.993,
+      "price_yes_current": 0.007
     },
     {
       "market_id": "1397290",
@@ -2304,8 +2304,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.908,
-      "price_yes_current": 0.092
+      "current_price": 0.909,
+      "price_yes_current": 0.091
     },
     {
       "market_id": "689399",
@@ -2772,8 +2772,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9935,
-      "price_yes_current": 0.0065
+      "current_price": 0.994,
+      "price_yes_current": 0.006
     },
     {
       "market_id": "1494826",
@@ -2808,8 +2808,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9745,
-      "price_yes_current": 0.0255
+      "current_price": 0.973,
+      "price_yes_current": 0.027
     },
     {
       "market_id": "1466802",
@@ -2844,8 +2844,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.906,
-      "price_yes_current": 0.094
+      "current_price": 0.905,
+      "price_yes_current": 0.095
     },
     {
       "market_id": "1487680",
@@ -3168,8 +3168,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.954,
-      "price_yes_current": 0.046
+      "current_price": 0.9565,
+      "price_yes_current": 0.0435
     },
     {
       "market_id": "1609452",
@@ -3888,8 +3888,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9915,
-      "price_yes_current": 0.0085
+      "current_price": 0.991,
+      "price_yes_current": 0.009
     },
     {
       "market_id": "1831658",
@@ -6008,12 +6008,12 @@
       "shares": 9.754901960784313,
       "cluster": "other",
       "expected_close": "2026-05-03",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.495,
-      "price_yes_current": 0.505
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2026-12-22 22:39",
+      "pnl": 4.754901960784313,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
     },
     {
       "market_id": "2024098",
@@ -6102,8 +6102,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.948,
-      "price_yes_current": 0.052
+      "current_price": 0.9475,
+      "price_yes_current": 0.0525
     },
     {
       "market_id": "2039645",
@@ -6444,8 +6444,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.979,
-      "price_yes_current": 0.021
+      "current_price": 0.9815,
+      "price_yes_current": 0.0185
     },
     {
       "market_id": "2125369",
@@ -6750,8 +6750,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.06000000000000005,
-      "price_yes_current": 0.94
+      "current_price": 0.06799999999999995,
+      "price_yes_current": 0.932
     },
     {
       "market_id": "1919425",
@@ -12928,12 +12928,30 @@
       "pnl": -25.0,
       "current_price": 0.0,
       "price_yes_current": 1.0
+    },
+    {
+      "market_id": "2024096",
+      "question": "Pakistan Super League: Rawalpindi Pindiz vs Peshawar Zalmi - Toss Match Double Peshawar Zalmi Winner",
+      "token_id": "70044721722360908586078193375810835583789031633594221393781811852942935591999",
+      "bet_side": "NO",
+      "entry_date": "2026-04-25 18:38",
+      "entry_price": 0.51,
+      "size_usd": 5.0,
+      "shares": 9.754901960784313,
+      "cluster": "other",
+      "expected_close": "2026-05-03",
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2026-12-22 22:39",
+      "pnl": 4.754901960784313,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
     }
   ],
   "created_at": "2026-02-08T22:16:55.329070",
-  "last_updated": "2026-12-22T13:12:48.804440",
+  "last_updated": "2026-12-22T22:39:21.391511",
   "total_trades": 380,
-  "wins": 209,
+  "wins": 210,
   "losses": 129,
-  "total_pnl": 434.1780648021604
+  "total_pnl": 438.9329667629447
 }

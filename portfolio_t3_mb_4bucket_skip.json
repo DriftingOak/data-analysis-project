@@ -1,6 +1,6 @@
 {
   "bankroll_initial": 1000,
-  "bankroll_current": 1274.6498925621336,
+  "bankroll_current": 1279.4047945229179,
   "entry_cost_rate": 0.005,
   "positions": [
     {
@@ -504,8 +504,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9319999999999999,
-      "price_yes_current": 0.068
+      "current_price": 0.943,
+      "price_yes_current": 0.057
     },
     {
       "market_id": "1277634",
@@ -630,8 +630,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.892,
-      "price_yes_current": 0.108
+      "current_price": 0.8925,
+      "price_yes_current": 0.1075
     },
     {
       "market_id": "540843",
@@ -1656,8 +1656,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9875,
-      "price_yes_current": 0.0125
+      "current_price": 0.993,
+      "price_yes_current": 0.007
     },
     {
       "market_id": "1397290",
@@ -2430,8 +2430,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.908,
-      "price_yes_current": 0.092
+      "current_price": 0.909,
+      "price_yes_current": 0.091
     },
     {
       "market_id": "689399",
@@ -2880,8 +2880,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9745,
-      "price_yes_current": 0.0255
+      "current_price": 0.973,
+      "price_yes_current": 0.027
     },
     {
       "market_id": "1487673",
@@ -2916,8 +2916,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.906,
-      "price_yes_current": 0.094
+      "current_price": 0.905,
+      "price_yes_current": 0.095
     },
     {
       "market_id": "1487680",
@@ -5648,12 +5648,12 @@
       "shares": 9.754901960784313,
       "cluster": "other",
       "expected_close": "2026-05-03",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.495,
-      "price_yes_current": 0.505
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2026-12-22 22:39",
+      "pnl": 4.754901960784313,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
     },
     {
       "market_id": "2039534",
@@ -5724,8 +5724,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.948,
-      "price_yes_current": 0.052
+      "current_price": 0.9475,
+      "price_yes_current": 0.0525
     },
     {
       "market_id": "2039645",
@@ -6084,8 +6084,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.979,
-      "price_yes_current": 0.021
+      "current_price": 0.9815,
+      "price_yes_current": 0.0185
     },
     {
       "market_id": "2125369",
@@ -6498,8 +6498,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.06000000000000005,
-      "price_yes_current": 0.94
+      "current_price": 0.06799999999999995,
+      "price_yes_current": 0.932
     }
   ],
   "closed_trades": [
@@ -12406,12 +12406,30 @@
       "pnl": -25.0,
       "current_price": 0.0,
       "price_yes_current": 1.0
+    },
+    {
+      "market_id": "2024096",
+      "question": "Pakistan Super League: Rawalpindi Pindiz vs Peshawar Zalmi - Toss Match Double Peshawar Zalmi Winner",
+      "token_id": "70044721722360908586078193375810835583789031633594221393781811852942935591999",
+      "bet_side": "NO",
+      "entry_date": "2026-04-25 18:38",
+      "entry_price": 0.51,
+      "size_usd": 5.0,
+      "shares": 9.754901960784313,
+      "cluster": "other",
+      "expected_close": "2026-05-03",
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2026-12-22 22:39",
+      "pnl": 4.754901960784313,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
     }
   ],
   "created_at": "2026-02-08T22:16:55.329081",
-  "last_updated": "2026-12-22T13:12:48.895039",
+  "last_updated": "2026-12-22T22:39:21.412177",
   "total_trades": 361,
-  "wins": 198,
+  "wins": 199,
   "losses": 130,
-  "total_pnl": 274.6498925621335
+  "total_pnl": 279.4047945229178
 }
