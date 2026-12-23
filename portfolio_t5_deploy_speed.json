@@ -1,6 +1,6 @@
 {
   "bankroll_initial": 500,
-  "bankroll_current": 852.3056677195166,
+  "bankroll_current": 837.3056677195166,
   "entry_cost_rate": 0.005,
   "positions": [
     {
@@ -396,8 +396,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.983,
-      "price_yes_current": 0.017
+      "current_price": 0.9895,
+      "price_yes_current": 0.0105
     },
     {
       "market_id": "1336154",
@@ -4586,12 +4586,12 @@
       "shares": 9.95,
       "cluster": "other",
       "expected_close": "2026-04-29",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.505,
-      "price_yes_current": 0.495
+      "status": "closed",
+      "resolution": "lose",
+      "close_date": "2026-12-23 12:54",
+      "pnl": -5.0,
+      "current_price": 0.0,
+      "price_yes_current": 1.0
     },
     {
       "market_id": "1992312",
@@ -4626,8 +4626,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.43999999999999995,
-      "price_yes_current": 0.56
+      "current_price": 0.5,
+      "price_yes_current": 0.5
     },
     {
       "market_id": "1992559",
@@ -4784,12 +4784,12 @@
       "shares": 9.754901960784313,
       "cluster": "other",
       "expected_close": "2026-04-29",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.51,
-      "price_yes_current": 0.49
+      "status": "closed",
+      "resolution": "lose",
+      "close_date": "2026-12-23 12:54",
+      "pnl": -5.0,
+      "current_price": 0.0,
+      "price_yes_current": 1.0
     },
     {
       "market_id": "1992577",
@@ -4856,12 +4856,12 @@
       "shares": 10.153061224489795,
       "cluster": "other",
       "expected_close": "2026-05-01",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.495,
-      "price_yes_current": 0.505
+      "status": "closed",
+      "resolution": "lose",
+      "close_date": "2026-12-23 12:54",
+      "pnl": -5.0,
+      "current_price": 0.0,
+      "price_yes_current": 1.0
     },
     {
       "market_id": "1910335",
@@ -11326,12 +11326,66 @@
       "pnl": 5.05050505050505,
       "current_price": 1.0,
       "price_yes_current": 0.0
+    },
+    {
+      "market_id": "1992579",
+      "question": "Pakistan Super League: Peshawar Zalmi vs Multan Sultans - Team Top Batter Draw",
+      "token_id": "115095675759143628029901548790574174650516499717702206423170570610648053810332",
+      "bet_side": "NO",
+      "entry_date": "2026-04-17 18:45",
+      "entry_price": 0.5,
+      "size_usd": 5.0,
+      "shares": 9.95,
+      "cluster": "other",
+      "expected_close": "2026-04-29",
+      "status": "closed",
+      "resolution": "lose",
+      "close_date": "2026-12-23 12:54",
+      "pnl": -5.0,
+      "current_price": 0.0,
+      "price_yes_current": 1.0
+    },
+    {
+      "market_id": "1992576",
+      "question": "Pakistan Super League: Peshawar Zalmi vs Multan Sultans - Most Sixes Draw",
+      "token_id": "88758003351031286382544805391998107214518104162679426307827727488627980840271",
+      "bet_side": "NO",
+      "entry_date": "2026-04-20 01:51",
+      "entry_price": 0.51,
+      "size_usd": 5.0,
+      "shares": 9.754901960784313,
+      "cluster": "other",
+      "expected_close": "2026-04-29",
+      "status": "closed",
+      "resolution": "lose",
+      "close_date": "2026-12-23 12:54",
+      "pnl": -5.0,
+      "current_price": 0.0,
+      "price_yes_current": 1.0
+    },
+    {
+      "market_id": "2007187",
+      "question": "Pakistan Super League: Islamabad United vs Peshawar Zalmi - Toss Match Double Draw",
+      "token_id": "53942303339557218090965480595099637264315722238453429438800047766386416353476",
+      "bet_side": "NO",
+      "entry_date": "2026-04-20 01:51",
+      "entry_price": 0.49,
+      "size_usd": 5.0,
+      "shares": 10.153061224489795,
+      "cluster": "other",
+      "expected_close": "2026-05-01",
+      "status": "closed",
+      "resolution": "lose",
+      "close_date": "2026-12-23 12:54",
+      "pnl": -5.0,
+      "current_price": 0.0,
+      "price_yes_current": 1.0
     }
   ],
   "created_at": "2026-02-08T22:16:55.329182",
-  "last_updated": "2026-12-23T04:02:13.396118",
+  "last_updated": "2026-12-23T12:54:11.474536",
   "total_trades": 322,
   "wins": 193,
-  "losses": 114,
-  "total_pnl": 352.3056677195166
+  "losses": 117,
+  "total_pnl": 337.3056677195166
 }

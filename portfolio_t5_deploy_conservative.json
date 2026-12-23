@@ -1,6 +1,6 @@
 {
   "bankroll_initial": 1000,
-  "bankroll_current": 1474.554881328029,
+  "bankroll_current": 1493.8321424046308,
   "entry_cost_rate": 0.005,
   "positions": [
     {
@@ -54,8 +54,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.983,
-      "price_yes_current": 0.017
+      "current_price": 0.9895,
+      "price_yes_current": 0.0105
     },
     {
       "market_id": "1277912",
@@ -648,8 +648,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9605,
-      "price_yes_current": 0.0395
+      "current_price": 0.9355,
+      "price_yes_current": 0.0645
     },
     {
       "market_id": "1333272",
@@ -702,8 +702,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.945,
-      "price_yes_current": 0.055
+      "current_price": 0.9405,
+      "price_yes_current": 0.0595
     },
     {
       "market_id": "1121887",
@@ -2088,8 +2088,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.982,
-      "price_yes_current": 0.018
+      "current_price": 0.984,
+      "price_yes_current": 0.016
     },
     {
       "market_id": "1123479",
@@ -2286,8 +2286,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9135,
-      "price_yes_current": 0.0865
+      "current_price": 0.9185,
+      "price_yes_current": 0.0815
     },
     {
       "market_id": "1450241",
@@ -2574,8 +2574,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9925,
-      "price_yes_current": 0.0075
+      "current_price": 0.996,
+      "price_yes_current": 0.004
     },
     {
       "market_id": "1116062",
@@ -2592,8 +2592,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.995,
-      "price_yes_current": 0.005
+      "current_price": 0.994,
+      "price_yes_current": 0.006
     },
     {
       "market_id": "1439532",
@@ -2718,8 +2718,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.974,
-      "price_yes_current": 0.026
+      "current_price": 0.958,
+      "price_yes_current": 0.042
     },
     {
       "market_id": "1466801",
@@ -5580,8 +5580,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.43999999999999995,
-      "price_yes_current": 0.56
+      "current_price": 0.5,
+      "price_yes_current": 0.5
     },
     {
       "market_id": "1992571",
@@ -5594,12 +5594,12 @@
       "shares": 10.153061224489795,
       "cluster": "other",
       "expected_close": "2026-04-29",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.485,
-      "price_yes_current": 0.515
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2026-12-23 12:54",
+      "pnl": 5.153061224489795,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
     },
     {
       "market_id": "1992573",
@@ -5630,12 +5630,12 @@
       "shares": 9.754901960784313,
       "cluster": "other",
       "expected_close": "2026-04-29",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.51,
-      "price_yes_current": 0.49
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2026-12-23 12:54",
+      "pnl": 4.754901960784313,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
     },
     {
       "market_id": "1992580",
@@ -5670,8 +5670,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.56,
-      "price_yes_current": 0.44
+      "current_price": 0.5,
+      "price_yes_current": 0.5
     },
     {
       "market_id": "1992576",
@@ -5684,12 +5684,12 @@
       "shares": 9.754901960784313,
       "cluster": "other",
       "expected_close": "2026-04-29",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.51,
-      "price_yes_current": 0.49
+      "status": "closed",
+      "resolution": "lose",
+      "close_date": "2026-12-23 12:54",
+      "pnl": -5.0,
+      "current_price": 0.0,
+      "price_yes_current": 1.0
     },
     {
       "market_id": "1992578",
@@ -5702,12 +5702,12 @@
       "shares": 9.567307692307692,
       "cluster": "other",
       "expected_close": "2026-04-29",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.51,
-      "price_yes_current": 0.49
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2026-12-23 12:54",
+      "pnl": 4.567307692307692,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
     },
     {
       "market_id": "1992579",
@@ -5720,12 +5720,12 @@
       "shares": 9.95,
       "cluster": "other",
       "expected_close": "2026-04-29",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.505,
-      "price_yes_current": 0.495
+      "status": "closed",
+      "resolution": "lose",
+      "close_date": "2026-12-23 12:54",
+      "pnl": -5.0,
+      "current_price": 0.0,
+      "price_yes_current": 1.0
     },
     {
       "market_id": "2007183",
@@ -5810,12 +5810,12 @@
       "shares": 9.85148514851485,
       "cluster": "other",
       "expected_close": "2026-05-01",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.505,
-      "price_yes_current": 0.495
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2026-12-23 12:54",
+      "pnl": 4.8514851485148505,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
     },
     {
       "market_id": "2007187",
@@ -5828,12 +5828,12 @@
       "shares": 10.153061224489795,
       "cluster": "other",
       "expected_close": "2026-05-01",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.495,
-      "price_yes_current": 0.505
+      "status": "closed",
+      "resolution": "lose",
+      "close_date": "2026-12-23 12:54",
+      "pnl": -5.0,
+      "current_price": 0.0,
+      "price_yes_current": 1.0
     },
     {
       "market_id": "2007188",
@@ -5846,12 +5846,12 @@
       "shares": 9.95,
       "cluster": "other",
       "expected_close": "2026-05-01",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.505,
-      "price_yes_current": 0.495
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2026-12-23 12:54",
+      "pnl": 4.949999999999999,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
     },
     {
       "market_id": "2007189",
@@ -5864,12 +5864,12 @@
       "shares": 10.05050505050505,
       "cluster": "other",
       "expected_close": "2026-05-01",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.485,
-      "price_yes_current": 0.515
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2026-12-23 12:54",
+      "pnl": 5.05050505050505,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
     },
     {
       "market_id": "2007190",
@@ -5954,12 +5954,12 @@
       "shares": 9.95,
       "cluster": "other",
       "expected_close": "2026-05-01",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.49,
-      "price_yes_current": 0.51
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2026-12-23 12:54",
+      "pnl": 4.949999999999999,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
     },
     {
       "market_id": "2007193",
@@ -6336,8 +6336,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9475,
-      "price_yes_current": 0.0525
+      "current_price": 0.9465,
+      "price_yes_current": 0.0535
     },
     {
       "market_id": "2039645",
@@ -6966,8 +6966,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9295,
-      "price_yes_current": 0.0705
+      "current_price": 0.9205,
+      "price_yes_current": 0.0795
     }
   ],
   "closed_trades": [
@@ -13108,12 +13108,192 @@
       "pnl": 4.754901960784313,
       "current_price": 1.0,
       "price_yes_current": 0.0
+    },
+    {
+      "market_id": "1992571",
+      "question": "Pakistan Super League: Peshawar Zalmi vs Multan Sultans - Completed match?",
+      "token_id": "71424228541019420384032451794229772065272283703204786503207255192696809067620",
+      "bet_side": "NO",
+      "entry_date": "2026-04-18 01:25",
+      "entry_price": 0.49,
+      "size_usd": 5.0,
+      "shares": 10.153061224489795,
+      "cluster": "other",
+      "expected_close": "2026-04-29",
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2026-12-23 12:54",
+      "pnl": 5.153061224489795,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
+    },
+    {
+      "market_id": "1992575",
+      "question": "Pakistan Super League: Peshawar Zalmi vs Multan Sultans - Most Sixes Peshawar Zalmi Winner",
+      "token_id": "93169531226436005788810910689551159612450710709279098646437036670303180585100",
+      "bet_side": "NO",
+      "entry_date": "2026-04-18 01:25",
+      "entry_price": 0.51,
+      "size_usd": 5.0,
+      "shares": 9.754901960784313,
+      "cluster": "other",
+      "expected_close": "2026-04-29",
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2026-12-23 12:54",
+      "pnl": 4.754901960784313,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
+    },
+    {
+      "market_id": "1992576",
+      "question": "Pakistan Super League: Peshawar Zalmi vs Multan Sultans - Most Sixes Draw",
+      "token_id": "88758003351031286382544805391998107214518104162679426307827727488627980840271",
+      "bet_side": "NO",
+      "entry_date": "2026-04-18 06:58",
+      "entry_price": 0.51,
+      "size_usd": 5.0,
+      "shares": 9.754901960784313,
+      "cluster": "other",
+      "expected_close": "2026-04-29",
+      "status": "closed",
+      "resolution": "lose",
+      "close_date": "2026-12-23 12:54",
+      "pnl": -5.0,
+      "current_price": 0.0,
+      "price_yes_current": 1.0
+    },
+    {
+      "market_id": "1992578",
+      "question": "Pakistan Super League: Peshawar Zalmi vs Multan Sultans - Team Top Batter Peshawar Zalmi Winner",
+      "token_id": "35997767160081371117509200435163371713793709105298212310090700480545182934974",
+      "bet_side": "NO",
+      "entry_date": "2026-04-18 06:58",
+      "entry_price": 0.52,
+      "size_usd": 5.0,
+      "shares": 9.567307692307692,
+      "cluster": "other",
+      "expected_close": "2026-04-29",
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2026-12-23 12:54",
+      "pnl": 4.567307692307692,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
+    },
+    {
+      "market_id": "1992579",
+      "question": "Pakistan Super League: Peshawar Zalmi vs Multan Sultans - Team Top Batter Draw",
+      "token_id": "115095675759143628029901548790574174650516499717702206423170570610648053810332",
+      "bet_side": "NO",
+      "entry_date": "2026-04-18 06:58",
+      "entry_price": 0.5,
+      "size_usd": 5.0,
+      "shares": 9.95,
+      "cluster": "other",
+      "expected_close": "2026-04-29",
+      "status": "closed",
+      "resolution": "lose",
+      "close_date": "2026-12-23 12:54",
+      "pnl": -5.0,
+      "current_price": 0.0,
+      "price_yes_current": 1.0
+    },
+    {
+      "market_id": "2007186",
+      "question": "Pakistan Super League: Islamabad United vs Peshawar Zalmi - Toss Match Double Islamabad United Winner",
+      "token_id": "27775808834927336806099474388092874064767058124476871513065241529760095928954",
+      "bet_side": "NO",
+      "entry_date": "2026-04-20 01:51",
+      "entry_price": 0.505,
+      "size_usd": 5.0,
+      "shares": 9.85148514851485,
+      "cluster": "other",
+      "expected_close": "2026-05-01",
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2026-12-23 12:54",
+      "pnl": 4.8514851485148505,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
+    },
+    {
+      "market_id": "2007187",
+      "question": "Pakistan Super League: Islamabad United vs Peshawar Zalmi - Toss Match Double Draw",
+      "token_id": "53942303339557218090965480595099637264315722238453429438800047766386416353476",
+      "bet_side": "NO",
+      "entry_date": "2026-04-20 01:51",
+      "entry_price": 0.49,
+      "size_usd": 5.0,
+      "shares": 10.153061224489795,
+      "cluster": "other",
+      "expected_close": "2026-05-01",
+      "status": "closed",
+      "resolution": "lose",
+      "close_date": "2026-12-23 12:54",
+      "pnl": -5.0,
+      "current_price": 0.0,
+      "price_yes_current": 1.0
+    },
+    {
+      "market_id": "2007188",
+      "question": "Pakistan Super League: Islamabad United vs Peshawar Zalmi - Toss Match Double Peshawar Zalmi Winner",
+      "token_id": "40272030859737794872580332691708994303366581987452559998358647704220871270162",
+      "bet_side": "NO",
+      "entry_date": "2026-04-20 01:51",
+      "entry_price": 0.5,
+      "size_usd": 5.0,
+      "shares": 9.95,
+      "cluster": "other",
+      "expected_close": "2026-05-01",
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2026-12-23 12:54",
+      "pnl": 4.949999999999999,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
+    },
+    {
+      "market_id": "2007189",
+      "question": "Pakistan Super League: Islamabad United vs Peshawar Zalmi - Most Sixes Islamabad United Winner",
+      "token_id": "48867677098160603151656129771405193696003996461029336687189437394370365462950",
+      "bet_side": "NO",
+      "entry_date": "2026-04-20 01:51",
+      "entry_price": 0.495,
+      "size_usd": 5.0,
+      "shares": 10.05050505050505,
+      "cluster": "other",
+      "expected_close": "2026-05-01",
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2026-12-23 12:54",
+      "pnl": 5.05050505050505,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
+    },
+    {
+      "market_id": "2007192",
+      "question": "Pakistan Super League: Islamabad United vs Peshawar Zalmi - Team Top Batter Islamabad United Winner",
+      "token_id": "49098639852069113138698849034273866021270929233197611565187315615439081850989",
+      "bet_side": "NO",
+      "entry_date": "2026-04-20 07:52",
+      "entry_price": 0.5,
+      "size_usd": 5.0,
+      "shares": 9.95,
+      "cluster": "other",
+      "expected_close": "2026-05-01",
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2026-12-23 12:54",
+      "pnl": 4.949999999999999,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
     }
   ],
   "created_at": "2026-02-08T22:16:55.329159",
-  "last_updated": "2026-12-23T04:02:13.359366",
+  "last_updated": "2026-12-23T12:54:11.433185",
   "total_trades": 387,
-  "wins": 212,
-  "losses": 129,
-  "total_pnl": 474.5548813280291
+  "wins": 219,
+  "losses": 132,
+  "total_pnl": 493.83214240463076
 }
