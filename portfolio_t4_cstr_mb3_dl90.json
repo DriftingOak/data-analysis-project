@@ -1,6 +1,6 @@
 {
   "bankroll_initial": 1000,
-  "bankroll_current": 1365.1254702697838,
+  "bankroll_current": 1411.4005419030218,
   "entry_cost_rate": 0.005,
   "positions": [
     {
@@ -7070,12 +7070,12 @@
       "shares": 71.27507163323783,
       "cluster": "other",
       "expected_close": "2027-01-01",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.134,
-      "price_yes_current": 0.866
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2026-12-28 15:08",
+      "pnl": 46.27507163323783,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
     },
     {
       "market_id": "678747",
@@ -7092,8 +7092,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.019499999999999962,
-      "price_yes_current": 0.9805
+      "current_price": 0.01849999999999996,
+      "price_yes_current": 0.9815
     },
     {
       "market_id": "1105744",
@@ -7110,8 +7110,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.0040000000000000036,
-      "price_yes_current": 0.996
+      "current_price": 0.0044999999999999485,
+      "price_yes_current": 0.9955
     },
     {
       "market_id": "567688",
@@ -13864,12 +13864,30 @@
       "pnl": 5.153061224489795,
       "current_price": 1.0,
       "price_yes_current": 0.0
+    },
+    {
+      "market_id": "678777",
+      "question": "Will the US strike 8 countries in 2026?",
+      "token_id": "48104476277248651078025403001110186156043502055626284334477243629003399032624",
+      "bet_side": "NO",
+      "entry_date": "2026-10-03 10:49",
+      "entry_price": 0.349,
+      "size_usd": 25.0,
+      "shares": 71.27507163323783,
+      "cluster": "other",
+      "expected_close": "2027-01-01",
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2026-12-28 15:08",
+      "pnl": 46.27507163323783,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
     }
   ],
   "created_at": "2026-02-08T22:16:55.329149",
-  "last_updated": "2026-12-28T03:55:43.209953",
+  "last_updated": "2026-12-28T15:08:02.212221",
   "total_trades": 396,
-  "wins": 230,
+  "wins": 231,
   "losses": 144,
-  "total_pnl": 365.12547026978393
+  "total_pnl": 411.40054190302175
 }

@@ -1,6 +1,6 @@
 {
   "bankroll_initial": 1000,
-  "bankroll_current": 1279.4047945229179,
+  "bankroll_current": 1270.066708983203,
   "entry_cost_rate": 0.005,
   "positions": [
     {
@@ -162,8 +162,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.993,
-      "price_yes_current": 0.007
+      "current_price": 0.994,
+      "price_yes_current": 0.006
     },
     {
       "market_id": "994858",
@@ -504,8 +504,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.946,
-      "price_yes_current": 0.054
+      "current_price": 0.951,
+      "price_yes_current": 0.049
     },
     {
       "market_id": "1277634",
@@ -774,8 +774,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9955,
-      "price_yes_current": 0.0045
+      "current_price": 0.9965,
+      "price_yes_current": 0.0035
     },
     {
       "market_id": "1277640",
@@ -1314,8 +1314,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9925,
-      "price_yes_current": 0.0075
+      "current_price": 0.9975,
+      "price_yes_current": 0.0025
     },
     {
       "market_id": "1277642",
@@ -1656,8 +1656,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.985,
-      "price_yes_current": 0.015
+      "current_price": 0.989,
+      "price_yes_current": 0.011
     },
     {
       "market_id": "1397290",
@@ -1692,8 +1692,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9875,
-      "price_yes_current": 0.0125
+      "current_price": 0.99,
+      "price_yes_current": 0.01
     },
     {
       "market_id": "1397296",
@@ -2426,12 +2426,12 @@
       "shares": 14.740740740740739,
       "cluster": "latam",
       "expected_close": "2026-12-31",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.8625,
-      "price_yes_current": 0.1375
+      "status": "closed",
+      "resolution": "lose",
+      "close_date": "2026-12-28 15:08",
+      "pnl": -10.0,
+      "current_price": 0.0,
+      "price_yes_current": 1.0
     },
     {
       "market_id": "689399",
@@ -2880,8 +2880,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.9765,
-      "price_yes_current": 0.0235
+      "current_price": 0.98,
+      "price_yes_current": 0.02
     },
     {
       "market_id": "1487673",
@@ -2912,12 +2912,12 @@
       "shares": 51.82291666666667,
       "cluster": "latam",
       "expected_close": "2026-12-31",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.8845,
-      "price_yes_current": 0.1155
+      "status": "closed",
+      "resolution": "lose",
+      "close_date": "2026-12-28 15:08",
+      "pnl": -25.0,
+      "current_price": 0.0,
+      "price_yes_current": 1.0
     },
     {
       "market_id": "1487680",
@@ -4842,8 +4842,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.987,
-      "price_yes_current": 0.013
+      "current_price": 0.988,
+      "price_yes_current": 0.012
     },
     {
       "market_id": "1959801",
@@ -5058,8 +5058,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.0040000000000000036,
-      "price_yes_current": 0.996
+      "current_price": 0.0044999999999999485,
+      "price_yes_current": 0.9955
     },
     {
       "market_id": "1969907",
@@ -5724,8 +5724,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.945,
-      "price_yes_current": 0.055
+      "current_price": 0.9445,
+      "price_yes_current": 0.0555
     },
     {
       "market_id": "2039645",
@@ -5994,8 +5994,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.971,
-      "price_yes_current": 0.029
+      "current_price": 0.972,
+      "price_yes_current": 0.028
     },
     {
       "market_id": "2053635",
@@ -6174,8 +6174,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.987,
-      "price_yes_current": 0.013
+      "current_price": 0.9865,
+      "price_yes_current": 0.0135
     },
     {
       "market_id": "2155052",
@@ -6462,8 +6462,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.019499999999999962,
-      "price_yes_current": 0.9805
+      "current_price": 0.01849999999999996,
+      "price_yes_current": 0.9815
     },
     {
       "market_id": "682708",
@@ -6494,12 +6494,12 @@
       "shares": 50.66191446028513,
       "cluster": "other",
       "expected_close": "2026-12-31",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.134,
-      "price_yes_current": 0.866
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2026-12-28 15:08",
+      "pnl": 25.661914460285132,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
     }
   ],
   "closed_trades": [
@@ -12424,12 +12424,66 @@
       "pnl": 4.754901960784313,
       "current_price": 1.0,
       "price_yes_current": 0.0
+    },
+    {
+      "market_id": "1439093",
+      "question": "US x Cuba military clash in 2026?",
+      "token_id": "36171949415941209163731651383929137457666440830959284956567399765984618770444",
+      "bet_side": "NO",
+      "entry_date": "2026-03-01 01:22",
+      "entry_price": 0.675,
+      "size_usd": 10.0,
+      "shares": 14.740740740740739,
+      "cluster": "latam",
+      "expected_close": "2026-12-31",
+      "status": "closed",
+      "resolution": "lose",
+      "close_date": "2026-12-28 15:08",
+      "pnl": -10.0,
+      "current_price": 0.0,
+      "price_yes_current": 1.0
+    },
+    {
+      "market_id": "1107582",
+      "question": "US strike on Cuba by December 31?",
+      "token_id": "55782999195478978645683058282751482473275270795090145277907596121415418369349",
+      "bet_side": "NO",
+      "entry_date": "2026-03-08 18:22",
+      "entry_price": 0.48,
+      "size_usd": 25.0,
+      "shares": 51.82291666666667,
+      "cluster": "latam",
+      "expected_close": "2026-12-31",
+      "status": "closed",
+      "resolution": "lose",
+      "close_date": "2026-12-28 15:08",
+      "pnl": -25.0,
+      "current_price": 0.0,
+      "price_yes_current": 1.0
+    },
+    {
+      "market_id": "678777",
+      "question": "Will the US strike 8 countries in 2026?",
+      "token_id": "48104476277248651078025403001110186156043502055626284334477243629003399032624",
+      "bet_side": "NO",
+      "entry_date": "2026-08-01 18:54",
+      "entry_price": 0.491,
+      "size_usd": 25.0,
+      "shares": 50.66191446028513,
+      "cluster": "other",
+      "expected_close": "2026-12-31",
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2026-12-28 15:08",
+      "pnl": 25.661914460285132,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
     }
   ],
   "created_at": "2026-02-08T22:16:55.329081",
-  "last_updated": "2026-12-28T03:55:43.125846",
+  "last_updated": "2026-12-28T15:08:02.161582",
   "total_trades": 361,
-  "wins": 199,
-  "losses": 130,
-  "total_pnl": 279.4047945229178
+  "wins": 200,
+  "losses": 132,
+  "total_pnl": 270.06670898320294
 }
