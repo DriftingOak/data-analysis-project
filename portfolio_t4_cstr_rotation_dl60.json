@@ -1026,8 +1026,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.03049999999999997,
-      "price_yes_current": 0.9695
+      "current_price": 0.010000000000000009,
+      "price_yes_current": 0.99
     }
   ],
   "closed_trades": [
@@ -2005,7 +2005,7 @@
     }
   ],
   "created_at": "2026-02-08T22:16:55.329124",
-  "last_updated": "2026-12-31T13:41:26.368336",
+  "last_updated": "2026-12-31T22:58:29.611366",
   "total_trades": 57,
   "wins": 26,
   "losses": 28,

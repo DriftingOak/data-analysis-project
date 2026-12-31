@@ -1,6 +1,6 @@
 {
   "bankroll_initial": 1000,
-  "bankroll_current": 1441.191931312873,
+  "bankroll_current": 1416.191931312873,
   "entry_cost_rate": 0.005,
   "positions": [
     {
@@ -6822,8 +6822,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.03049999999999997,
-      "price_yes_current": 0.9695
+      "current_price": 0.010000000000000009,
+      "price_yes_current": 0.99
     },
     {
       "market_id": "567688",
@@ -6854,12 +6854,12 @@
       "shares": 82.36754966887416,
       "cluster": "latam",
       "expected_close": "2027-01-01",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.006000000000000005,
-      "price_yes_current": 0.994
+      "status": "closed",
+      "resolution": "lose",
+      "close_date": "2026-12-31 22:58",
+      "pnl": -25.0,
+      "current_price": 0.0,
+      "price_yes_current": 1.0
     }
   ],
   "closed_trades": [
@@ -13342,12 +13342,30 @@
       "pnl": 46.27507163323783,
       "current_price": 1.0,
       "price_yes_current": 0.0
+    },
+    {
+      "market_id": "1105744",
+      "question": "Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
+      "token_id": "21527446005162722668702146847806837944786417986794925592709069062391666573103",
+      "bet_side": "NO",
+      "entry_date": "2026-10-03 10:49",
+      "entry_price": 0.30200000000000005,
+      "size_usd": 25.0,
+      "shares": 82.36754966887416,
+      "cluster": "latam",
+      "expected_close": "2027-01-01",
+      "status": "closed",
+      "resolution": "lose",
+      "close_date": "2026-12-31 22:58",
+      "pnl": -25.0,
+      "current_price": 0.0,
+      "price_yes_current": 1.0
     }
   ],
   "created_at": "2026-02-08T22:16:55.329138",
-  "last_updated": "2026-12-31T13:41:26.370800",
+  "last_updated": "2026-12-31T22:58:29.615774",
   "total_trades": 381,
   "wins": 212,
-  "losses": 148,
-  "total_pnl": 441.191931312873
+  "losses": 149,
+  "total_pnl": 416.191931312873
 }
