@@ -1,6 +1,6 @@
 {
   "bankroll_initial": 1000,
-  "bankroll_current": 1070.0813513555495,
+  "bankroll_current": 1077.178125549098,
   "entry_cost_rate": 0.005,
   "positions": [
     {
@@ -126,8 +126,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.33499999999999996,
-      "price_yes_current": 0.665
+      "current_price": 0.32999999999999996,
+      "price_yes_current": 0.67
     },
     {
       "market_id": "1221318",
@@ -1332,8 +1332,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.916,
-      "price_yes_current": 0.084
+      "current_price": 0.8905,
+      "price_yes_current": 0.1095
     },
     {
       "market_id": "682708",
@@ -1400,12 +1400,12 @@
       "shares": 32.096774193548384,
       "cluster": "ukraine",
       "expected_close": "2027-01-01",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.999,
-      "price_yes_current": 0.001
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2027-01-01 23:00",
+      "pnl": 7.096774193548384,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
     },
     {
       "market_id": "1105742",
@@ -1494,8 +1494,26 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.8109999999999999,
-      "price_yes_current": 0.189
+      "current_price": 0.8035,
+      "price_yes_current": 0.1965
+    },
+    {
+      "market_id": "2737233",
+      "question": "Iran leadership change by June 30, 2027?",
+      "token_id": "4873866473576781461673824094832289054970626936457051935930934423294253776723",
+      "bet_side": "NO",
+      "entry_date": "2027-01-01 23:00",
+      "entry_price": 0.54,
+      "size_usd": 25,
+      "shares": 46.06481481481481,
+      "cluster": "mideast",
+      "expected_close": "2027-07-01",
+      "status": "open",
+      "resolution": null,
+      "close_date": null,
+      "pnl": null,
+      "current_price": null,
+      "price_yes_current": null
     }
   ],
   "closed_trades": [
@@ -2848,12 +2866,30 @@
       "pnl": 7.94701986754967,
       "current_price": 1.0,
       "price_yes_current": 0.0
+    },
+    {
+      "market_id": "1090496",
+      "question": "NATO x Russia military clash by December 31, 2026?",
+      "token_id": "76326875711147697076353707331532227929486722415800396469798548611383212234361",
+      "bet_side": "NO",
+      "entry_date": "2026-09-06 19:46",
+      "entry_price": 0.775,
+      "size_usd": 25,
+      "shares": 32.096774193548384,
+      "cluster": "ukraine",
+      "expected_close": "2027-01-01",
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2027-01-01 23:00",
+      "pnl": 7.096774193548384,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
     }
   ],
   "created_at": "2026-02-08T22:16:55.328980",
-  "last_updated": "2027-01-01T14:11:34.414307",
-  "total_trades": 83,
-  "wins": 41,
+  "last_updated": "2027-01-01T23:00:57.700457",
+  "total_trades": 84,
+  "wins": 42,
   "losses": 34,
-  "total_pnl": 70.08135135554954
+  "total_pnl": 77.17812554909793
 }

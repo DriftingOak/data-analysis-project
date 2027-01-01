@@ -1,6 +1,6 @@
 {
   "bankroll_initial": 5000.0,
-  "bankroll_current": 5503.406170311046,
+  "bankroll_current": 5523.991959593232,
   "entry_cost_rate": 0.03,
   "positions": [
     {
@@ -230,12 +230,12 @@
       "shares": 40.082644628099175,
       "cluster": "ukraine",
       "expected_close": "2026-12-31",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.9995,
-      "price_yes_current": 0.0005
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2027-01-01 23:00",
+      "pnl": 15.082644628099175,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
     },
     {
       "market_id": "1007633",
@@ -3722,12 +3722,12 @@
       "shares": 30.50314465408805,
       "cluster": "ukraine",
       "expected_close": "2026-12-31",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.999,
-      "price_yes_current": 0.001
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2027-01-01 23:00",
+      "pnl": 5.50314465408805,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
     },
     {
       "market_id": "1742093",
@@ -8644,12 +8644,48 @@
       "pnl": 5.696202531645568,
       "current_price": 1.0,
       "price_yes_current": 0.0
+    },
+    {
+      "market_id": "693519",
+      "question": "Ukraine agrees to limit size of armed forces before 2027?",
+      "token_id": "44948287872840569452368087440787385431227517937665754899112687310008762849448",
+      "bet_side": "NO",
+      "entry_date": "2026-01-19 04:52",
+      "entry_price": 0.605,
+      "size_usd": 25.0,
+      "shares": 40.082644628099175,
+      "cluster": "ukraine",
+      "expected_close": "2026-12-31",
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2027-01-01 23:00",
+      "pnl": 15.082644628099175,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
+    },
+    {
+      "market_id": "1090496",
+      "question": "NATO x Russia military clash by December 31, 2026?",
+      "token_id": "76326875711147697076353707331532227929486722415800396469798548611383212234361",
+      "bet_side": "NO",
+      "entry_date": "2026-03-30 01:29",
+      "entry_price": 0.795,
+      "size_usd": 25.0,
+      "shares": 30.50314465408805,
+      "cluster": "ukraine",
+      "expected_close": "2026-12-31",
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2027-01-01 23:00",
+      "pnl": 5.50314465408805,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
     }
   ],
   "created_at": "2026-01-19T04:52:41.392825",
-  "last_updated": "2027-01-01T14:11:34.392673",
+  "last_updated": "2027-01-01T23:00:57.450999",
   "total_trades": 243,
-  "wins": 168,
+  "wins": 170,
   "losses": 69,
-  "total_pnl": 503.4061703110454
+  "total_pnl": 523.9919595932327
 }

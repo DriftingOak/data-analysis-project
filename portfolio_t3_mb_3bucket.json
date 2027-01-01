@@ -1,6 +1,6 @@
 {
   "bankroll_initial": 1000,
-  "bankroll_current": 1684.8442582151497,
+  "bankroll_current": 1689.6950044838063,
   "entry_cost_rate": 0.005,
   "positions": [
     {
@@ -702,8 +702,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.33499999999999996,
-      "price_yes_current": 0.665
+      "current_price": 0.32999999999999996,
+      "price_yes_current": 0.67
     },
     {
       "market_id": "1105742",
@@ -2804,12 +2804,12 @@
       "shares": 14.850746268656717,
       "cluster": "ukraine",
       "expected_close": "2026-12-31",
-      "status": "open",
-      "resolution": null,
-      "close_date": null,
-      "pnl": null,
-      "current_price": 0.999,
-      "price_yes_current": 0.001
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2027-01-01 23:00",
+      "pnl": 4.850746268656717,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
     },
     {
       "market_id": "1466802",
@@ -13450,12 +13450,30 @@
       "pnl": -25.0,
       "current_price": 0.0,
       "price_yes_current": 1.0
+    },
+    {
+      "market_id": "1090496",
+      "question": "NATO x Russia military clash by December 31, 2026?",
+      "token_id": "76326875711147697076353707331532227929486722415800396469798548611383212234361",
+      "bet_side": "NO",
+      "entry_date": "2026-03-07 06:28",
+      "entry_price": 0.6699999999999999,
+      "size_usd": 10.0,
+      "shares": 14.850746268656717,
+      "cluster": "ukraine",
+      "expected_close": "2026-12-31",
+      "status": "closed",
+      "resolution": "win",
+      "close_date": "2027-01-01 23:00",
+      "pnl": 4.850746268656717,
+      "current_price": 1.0,
+      "price_yes_current": 0.0
     }
   ],
   "created_at": "2026-02-08T22:16:55.329070",
-  "last_updated": "2027-01-01T14:11:34.513649",
+  "last_updated": "2027-01-01T23:00:58.559726",
   "total_trades": 380,
-  "wins": 233,
+  "wins": 234,
   "losses": 134,
-  "total_pnl": 684.8442582151497
+  "total_pnl": 689.6950044838064
 }
