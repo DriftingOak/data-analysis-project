@@ -612,8 +612,8 @@
       "resolution": null,
       "close_date": null,
       "pnl": null,
-      "current_price": 0.32999999999999996,
-      "price_yes_current": 0.67
+      "current_price": 0.32499999999999996,
+      "price_yes_current": 0.675
     },
     {
       "market_id": "1105742",
@@ -12823,7 +12823,7 @@
     }
   ],
   "created_at": "2026-02-08T22:16:55.329081",
-  "last_updated": "2027-01-01T23:00:58.679740",
+  "last_updated": "2027-01-02T04:04:51.872657",
   "total_trades": 361,
   "wins": 217,
   "losses": 134,
